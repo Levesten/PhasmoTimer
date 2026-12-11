@@ -16,7 +16,7 @@ em "Executar mesmo assim".
 ## (GERAL)
 - **Inicialização automática e bandeja do sistema:** inicia com o Windows, fica discreto na bandeja do sistema e abre/fecha automaticamente junto com o jogo (ativado por padrão, podendo ser alternado na aba **Inicialização**).
 - **Configuração** para ajustar **Atalhos**, **Aparência** e **Inicialização**, além de **Fixar posição** e **Idioma** (`pt-BR` / `en`).
-- **Controle de janela e bandeja:** arraste a janela livremente pela tela, altere o tamanho e **fixe** a posição quando quiser. Use **Fechar** para manter na bandeja ou **Sair** no ícone da bandeja para encerrar por completo.
+- **Controle de janela e bandeja:** arraste a janela livremente pela tela, altere o **tamanho** e **fixe** a posição quando quiser. Use **Fechar** para manter na bandeja ou **Sair** no ícone da bandeja para encerrar por completo.
 - **Visual limpo e sem distrações:** interface focada no cronômetro durante as partidas.
 
 ### (Customização e Aparência)
