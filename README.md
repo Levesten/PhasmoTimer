@@ -6,7 +6,6 @@ Cronômetro personalizável desenvolvido para a comunidade de Phasmophobia/Outro
 
 ## Como baixar
 Acesse a aba **Releases** no menu à direita e faça o download da versão mais recente (`PhasmoTimer.zip`).
-Cronômetro personalizável desenvolvido para a comunidade de **Phasmophobia**.
 
 ## (AVISO DO WINDOWS (SMARTSCREEN):
 Ao abrir o executável pela primeira vez, o Windows pode exibir a tela
